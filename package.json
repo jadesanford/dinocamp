@@ -1,0 +1,11 @@
+{
+  "name": "dinocamp-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run start",
+    "dev": "npm run dev:backend & npm run dev:frontend"
+  }
+}
+
